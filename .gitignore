@@ -1,0 +1,6 @@
+math_program
+build/
+*.o
+.venv/
+__pycache__/
+.DS_Store
